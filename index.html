@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yongwin Trading Pty Ltd</title>
+<meta name="description" content="Yongwin Trading Pty Ltd is an Australian startup building AI applications for everyday planning.">
+<link rel="canonical" href="https://yongwin.com.au/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23141414'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23FAFAF7'%3EY%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fafaf7; --ink: #141414; --muted: #6b6b66; --rule: #e4e2da; --accent: #8a5a2b;
+    --serif: "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 var(--sans); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--rule); }
+  .mark { font: 600 17px/1 var(--serif); letter-spacing: .16em; }
+  nav a { color: var(--ink); text-decoration: none; font-size: 15px; border-bottom: 1px solid var(--ink); padding-bottom: 2px; }
+  .hero { padding: 96px 0 72px; }
+  .eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 24px; }
+  h1 { font: 400 clamp(40px, 7vw, 76px)/1.05 var(--serif); letter-spacing: -.015em; margin: 0; max-width: 14ch; }
+  .lede { font-size: clamp(18px, 2.2vw, 21px); color: #3a3a36; max-width: 36em; margin: 32px 0 0; }
+  .facts { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .fact { padding: 32px 28px 36px 0; }
+  .fact + .fact { padding-left: 28px; border-left: 1px solid var(--rule); }
+  .fact h2 { font: 600 13px/1.4 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+  .fact p { margin: 0; font-size: 16px; }
+  .contact { padding: 72px 0 88px; }
+  .contact h2 { font: 400 clamp(28px, 4vw, 40px)/1.2 var(--serif); margin: 0 0 16px; }
+  .contact a { color: var(--ink); font-size: 19px; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; color: var(--muted); font-size: 14px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  @media (max-width: 720px) {
+    .hero { padding: 64px 0 48px; }
+    .facts { grid-template-columns: 1fr; }
+    .fact, .fact + .fact { padding: 24px 0; border-left: 0; }
+    .fact + .fact { border-top: 1px solid var(--rule); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="mark">YONGWIN</div>
+    <nav><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">AI application startup · Australia</p>
+    <h1>Software that plans the day with you.</h1>
+    <p class="lede">Yongwin Trading Pty Ltd is an Australian startup building AI applications for everyday life. We combine language models with careful, predictable software to turn calendars and to-do lists into a plan people can actually follow.</p>
+  </section>
+
+  <section class="facts" aria-label="About the company">
+    <div class="fact">
+      <h2>What we build</h2>
+      <p>AI-assisted planning apps that break work into steps, estimate time and fit it around your meetings.</p>
+    </div>
+    <div class="fact">
+      <h2>Our first product</h2>
+      <p>A day planner for iPhone, Mac and Windows. In development, launching in 2027.</p>
+    </div>
+    <div class="fact">
+      <h2>How we work</h2>
+      <p>Privacy first: your data stays yours, and AI only sees what it needs to help.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get in touch</h2>
+    <a href="mailto:harry.g@yongwin.com.au">harry.g@yongwin.com.au</a>
+  </section>
+
+  <footer>
+    <span>© 2026 Yongwin Trading Pty Ltd</span>
+    <span>Australia</span>
+  </footer>
+</div>
+</body>
+</html>
